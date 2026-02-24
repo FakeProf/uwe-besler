@@ -28,9 +28,8 @@
 
   <main>
     <section class="hero">
-      <div class="hero-bg">
-        <div class="placeholder-img hero-placeholder" role="img" aria-label="Platzhalter: Handwerker bei der Arbeit"></div>
-      </div>
+      <!-- Optional später: Hero-Bild einfügen -->
+      <!-- <img class="hero-image" src="images/hero.jpg" alt="Handwerker bei der Arbeit"> -->
       <div class="container hero-content">
         <h1>Handwerk aus einer Hand</h1>
         <p class="hero-lead">Reinigung, Sanierung, Reparatur – Uwe Besler übernimmt alle handwerklichen Arbeiten zuverlässig und termingerecht.</p>
@@ -45,6 +44,20 @@
         <!-- 1. Galabau -->
         <div class="leistungsbereich" id="galabau">
           <h3 class="bereich-title">Galabau</h3>
+          <div class="referenzen-grid">
+            <figure class="referenz-card">
+              <img src="../../../.cursor/projects/c-Users-JBSte-OneDrive-code-active-Uwe-Website/assets/c__Users_JBSte_AppData_Roaming_Cursor_User_workspaceStorage_dacc322601e44e2d732e938d82e5c6e7_images_terasse_vorher-1c196491-4410-4d96-ba5b-32efde74b440.png" alt="Terrasse vorher">
+              <figcaption>Terrasse vorher</figcaption>
+            </figure>
+            <figure class="referenz-card">
+              <img src="../../../.cursor/projects/c-Users-JBSte-OneDrive-code-active-Uwe-Website/assets/c__Users_JBSte_AppData_Roaming_Cursor_User_workspaceStorage_dacc322601e44e2d732e938d82e5c6e7_images_terasse_nachher-124a7811-7ac3-47d0-a876-bb751ff02ecd.png" alt="Terrasse nachher">
+              <figcaption>Terrasse nachher</figcaption>
+            </figure>
+            <figure class="referenz-card">
+              <img src="../../../.cursor/projects/c-Users-JBSte-OneDrive-code-active-Uwe-Website/assets/c__Users_JBSte_AppData_Roaming_Cursor_User_workspaceStorage_dacc322601e44e2d732e938d82e5c6e7_images_Zaun-7cd70916-f3e2-4539-8c32-2352aa2071ac.png" alt="Zaun">
+              <figcaption>Zaun</figcaption>
+            </figure>
+          </div>
           <div class="leistungen-kategorien">
             <div class="kategorie-card">
               <h4>Pflege- und Pflanzarbeiten</h4>
@@ -109,7 +122,6 @@
           <h3 class="bereich-title">Hausmeisterservice</h3>
           <ol class="leistungen-list">
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Reinigungsservice"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">1</span>
                 <h3>Reinigungsservice</h3>
@@ -117,7 +129,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Sanierungsarbeiten"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">2</span>
                 <h3>Sanierungsarbeiten</h3>
@@ -125,7 +136,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Reparaturarbeiten"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">3</span>
                 <h3>Reparaturarbeiten aller Art</h3>
@@ -133,7 +143,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Baustellenendreinigung"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">4</span>
                 <h3>Baustellenendreinigung</h3>
@@ -141,7 +150,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Garagentore"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">5</span>
                 <h3>Garagentore</h3>
@@ -149,7 +157,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Markise"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">6</span>
                 <h3>Markise</h3>
@@ -157,7 +164,6 @@
               </div>
             </li>
             <li class="leistung-card">
-              <div class="leistung-img placeholder-img" role="img" aria-label="Platzhalter: Garagendach Sanierung"></div>
               <div class="leistung-body">
                 <span class="leistung-nr">7</span>
                 <h3>Garagendach Sanierung</h3>
@@ -203,8 +209,9 @@
     </section>
 
     <section id="ueber-uns" class="section ueber-uns">
-      <div class="container grid-2">
-        <div class="ueber-img placeholder-img" role="img" aria-label="Platzhalter: Uwe Besler / Team"></div>
+      <div class="container">
+        <!-- Optional später: Team-/Profilbild einfügen -->
+        <!-- <img class="ueber-img" src="images/ueber-uns.jpg" alt="Uwe Besler und Team"> -->
         <div class="ueber-text">
           <h2>Über uns</h2>
           <p>Uwe Besler übernimmt alle handwerklichen Arbeiten – von der Reinigung über Sanierung bis zur Reparatur. Mit Erfahrung, Zuverlässigkeit und fairen Preisen.</p>
@@ -221,22 +228,10 @@
             <p><strong>Uwe Besler</strong><br>Handwerk & Service</p>
             <p>Telefon: <a href="tel:+490000000000">[Platzhalter Telefon]</a></p>
             <p>E-Mail: <a href="mailto:info@example.com">[Platzhalter E-Mail]</a></p>
-            <a href="#rechnung" class="btn btn-secondary">Rechnung erstellen</a>
+            <a href="rechnung.html" class="btn btn-secondary">Rechnung erstellen</a>
           </div>
-          <div class="kontakt-placeholder placeholder-img" role="img" aria-label="Platzhalter: Kontakt / Standort"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="rechnung" class="section rechnung-tool">
-      <div class="container">
-        <h2 class="section-title">Rechnungen</h2>
-        <div class="rechnung-placeholder">
-          <div class="placeholder-img rechnung-img" role="img" aria-label="Platzhalter: Rechnungstool"></div>
-          <div class="rechnung-text">
-            <p><strong>Rechnung als PDF</strong> – in Kürze verfügbar.</p>
-            <p>Hier wird ein Tool für den Inhaber zum Erstellen und Herunterladen von Rechnungen als PDF bereitgestellt.</p>
-          </div>
+          <!-- Optional später: Standort-/Kontaktbild einfügen -->
+          <!-- <img class="kontakt-placeholder" src="images/kontakt.jpg" alt="Standort"> -->
         </div>
       </div>
     </section>
@@ -244,7 +239,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>© Uwe Besler – Handwerk & Service. Alle Rechte vorbehalten.</p>
+      <p>© Uwe Besler – Handwerk & Service. <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
     </div>
   </footer>
 
